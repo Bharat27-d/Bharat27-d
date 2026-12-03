@@ -18,7 +18,9 @@ I build clean, practical, and scalable web applications.
 ### Projects
 
 🚀 **RealOps** — Operations & management platform
+
 ☁️ **CloudWise** — Cloud infrastructure management platform
+
 🤖 **Discord Automation** — Bots, dashboards & community automation
 
 ### Connect
